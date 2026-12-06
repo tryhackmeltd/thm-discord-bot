@@ -1,4 +1,4 @@
-git+git://github.com/Rapptz/discord.py
+git+https://github.com/Rapptz/discord.py
 datetime
 mysql-connector-python
 Tweepy
